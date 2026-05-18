@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Laravel
+vendor/
+.env
+
+# Logs
+*.log
+
+# Build
+dist/
